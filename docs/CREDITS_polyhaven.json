@@ -1,0 +1,1230 @@
+{
+  "peeling_painted_wall": {
+    "type": "texture",
+    "name": "Peeling Painted Wall",
+    "authors": [
+      "Dimitrios Savva"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/peeling_painted_wall",
+    "use": "Reboco com tinta descascando (corredores do banco)"
+  },
+  "worn_plaster_wall": {
+    "type": "texture",
+    "name": "Worn Plaster Wall",
+    "authors": [
+      "Dimitrios Savva"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/worn_plaster_wall",
+    "use": "Reboco gasto creme"
+  },
+  "worn_cracked_plaster": {
+    "type": "texture",
+    "name": "Worn Cracked Plaster",
+    "authors": [
+      "Amal Kumar"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/worn_cracked_plaster",
+    "use": "Reboco rachado"
+  },
+  "damaged_plaster": {
+    "type": "texture",
+    "name": "Damaged Plaster",
+    "authors": [
+      "Amal Kumar"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/damaged_plaster",
+    "use": "Reboco danificado / buracos"
+  },
+  "decrepit_wallpaper": {
+    "type": "texture",
+    "name": "Decrepit Wallpaper",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/decrepit_wallpaper",
+    "use": "Papel de parede deteriorado"
+  },
+  "painted_brick": {
+    "type": "texture",
+    "name": "Painted Brick",
+    "authors": [
+      "Amal Kumar"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/painted_brick",
+    "use": "Tijolo pintado (porões)"
+  },
+  "concrete_block_wall": {
+    "type": "texture",
+    "name": "Concrete Block Wall",
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/concrete_block_wall",
+    "use": "Bloco de concreto (beco / porão)"
+  },
+  "red_brick_03": {
+    "type": "texture",
+    "name": "Red Brick 03",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/red_brick_03",
+    "use": "Tijolo vermelho (pilares do banco)"
+  },
+  "yellow_bricks": {
+    "type": "texture",
+    "name": "Yellow Bricks",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/yellow_bricks",
+    "use": "Tijolo bege (fachada do edifício arcade)"
+  },
+  "worn_brick_wall": {
+    "type": "texture",
+    "name": "Worn Brick Wall",
+    "authors": [
+      "Amal Kumar"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/worn_brick_wall",
+    "use": "Tijolo velho"
+  },
+  "white_sandstone_blocks_02": {
+    "type": "texture",
+    "name": "White Sandstone Blocks 02",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/white_sandstone_blocks_02",
+    "use": "Pedra clara (frisos / cornijas)"
+  },
+  "old_wood_floor": {
+    "type": "texture",
+    "name": "Old Wood Floor",
+    "authors": [
+      "Guillaume Monsergent"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/old_wood_floor",
+    "use": "Assoalho antigo"
+  },
+  "wood_floor_worn": {
+    "type": "texture",
+    "name": "Wood Floor Worn",
+    "authors": [
+      "Dimitrios Savva"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/wood_floor_worn",
+    "use": "Assoalho gasto"
+  },
+  "concrete_floor_worn_001": {
+    "type": "texture",
+    "name": "Concrete Floor Worn 001",
+    "authors": [
+      "Dimitrios Savva",
+      "Rico Cilliers"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/concrete_floor_worn_001",
+    "use": "Piso de concreto gasto"
+  },
+  "damaged_concrete_floor": {
+    "type": "texture",
+    "name": "Damaged Concrete Floor",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/damaged_concrete_floor",
+    "use": "Concreto danificado"
+  },
+  "worn_tile_floor": {
+    "type": "texture",
+    "name": "Worn Tile Floor",
+    "authors": [
+      "Dimitrios Savva"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/worn_tile_floor",
+    "use": "Piso de ladrilho gasto"
+  },
+  "old_linoleum_flooring_01": {
+    "type": "texture",
+    "name": "Old Linoleum Flooring 01",
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/old_linoleum_flooring_01",
+    "use": "Linóleo velho"
+  },
+  "dirty_carpet": {
+    "type": "texture",
+    "name": "Dirty Carpet",
+    "authors": [
+      "Rohit Seervi"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/dirty_carpet",
+    "use": "Carpete sujo"
+  },
+  "marble_tiles": {
+    "type": "texture",
+    "name": "Marble Tiles",
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/marble_tiles",
+    "use": "Mármore (hall do banco)"
+  },
+  "dark_wooden_planks": {
+    "type": "texture",
+    "name": "Dark Wooden Planks",
+    "authors": [
+      "Amal Kumar"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/dark_wooden_planks",
+    "use": "Madeira escura (portas, corrimãos)"
+  },
+  "wood_peeling_paint_weathered": {
+    "type": "texture",
+    "name": "Wood Peeling Paint Weathered",
+    "authors": [
+      "Rob Tuytel",
+      "Dimitrios Savva"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/wood_peeling_paint_weathered",
+    "use": "Madeira com tinta descascando"
+  },
+  "weathered_planks": {
+    "type": "texture",
+    "name": "Weathered Planks",
+    "authors": [
+      "Dario Barresi",
+      "Dimitrios Savva"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/weathered_planks",
+    "use": "Tábuas/compensado tapando aberturas"
+  },
+  "rusty_metal_02": {
+    "type": "texture",
+    "name": "Rusty Metal 02",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/rusty_metal_02",
+    "use": "Metal enferrujado"
+  },
+  "rusty_painted_metal": {
+    "type": "texture",
+    "name": "Rusty Painted Metal",
+    "authors": [
+      "Amal Kumar"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/rusty_painted_metal",
+    "use": "Metal pintado enferrujado (cofres, portas)"
+  },
+  "metal_plate": {
+    "type": "texture",
+    "name": "Metal Plate",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/metal_plate",
+    "use": "Chapa metálica"
+  },
+  "painted_metal_shutter": {
+    "type": "texture",
+    "name": "Painted Metal Shutter",
+    "authors": [
+      "Dario Barresi",
+      "Rico Cilliers",
+      "Charlotte Baglioni"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/painted_metal_shutter",
+    "use": "Porta de enrolar pintada"
+  },
+  "asphalt_02": {
+    "type": "texture",
+    "name": "Asphalt 02",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "use": "Asfalto"
+  },
+  "dirty_concrete": {
+    "type": "texture",
+    "name": "Dirty Concrete",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/dirty_concrete",
+    "use": "Calçada de concreto suja"
+  },
+  "sparse_grass": {
+    "type": "texture",
+    "name": "Sparse Grass",
+    "authors": [
+      "Amal Kumar"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/sparse_grass",
+    "use": "Grama rala (terrenos baldios)"
+  },
+  "forest_floor": {
+    "type": "texture",
+    "name": "Forest Floor",
+    "authors": [
+      "eye-candy.xyz"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/forest_floor",
+    "use": "Chão de floresta"
+  },
+  "gravel_floor": {
+    "type": "texture",
+    "name": "Gravel Floor",
+    "authors": [
+      "Jenelle van Heerden",
+      "Matterfield"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/gravel_floor",
+    "use": "Cascalho"
+  },
+  "bark_brown_02": {
+    "type": "texture",
+    "name": "Bark Brown 02",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/bark_brown_02",
+    "use": "Casca de árvore"
+  },
+  "ArmChair_01": {
+    "type": "model",
+    "name": "Arm Chair 01",
+    "authors": [
+      "Kirill Sannikov"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/ArmChair_01",
+    "use": ""
+  },
+  "WoodenChair_01": {
+    "type": "model",
+    "name": "Wooden Chair 01",
+    "authors": [
+      "Jake Mobley"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/WoodenChair_01",
+    "use": ""
+  },
+  "SchoolChair_01": {
+    "type": "model",
+    "name": "School Chair 01",
+    "authors": [
+      "Ethan Place"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/SchoolChair_01",
+    "use": ""
+  },
+  "SchoolDesk_01": {
+    "type": "model",
+    "name": "School Desk 01",
+    "authors": [
+      "Ethan Place"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/SchoolDesk_01",
+    "use": ""
+  },
+  "WoodenTable_01": {
+    "type": "model",
+    "name": "Wooden Table 01",
+    "authors": [
+      "Ethan Place"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/WoodenTable_01",
+    "use": ""
+  },
+  "metal_office_desk": {
+    "type": "model",
+    "name": "Metal Office Desk",
+    "authors": [
+      "Ulan Cabanilla"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/metal_office_desk",
+    "use": ""
+  },
+  "drawer_cabinet": {
+    "type": "model",
+    "name": "Drawer Cabinet",
+    "authors": [
+      "Ulan Cabanilla"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/drawer_cabinet",
+    "use": ""
+  },
+  "old_bed_frame": {
+    "type": "model",
+    "name": "Old Bed Frame",
+    "authors": [
+      "Luca B"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/old_bed_frame",
+    "use": ""
+  },
+  "vintage_cabinet_01": {
+    "type": "model",
+    "name": "Vintage Cabinet 01",
+    "authors": [
+      "Rico Cilliers"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/vintage_cabinet_01",
+    "use": ""
+  },
+  "painted_wooden_cabinet": {
+    "type": "model",
+    "name": "Painted Wooden Cabinet",
+    "authors": [
+      "Kirill Sannikov"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/painted_wooden_cabinet",
+    "use": ""
+  },
+  "wooden_bookshelf_worn": {
+    "type": "model",
+    "name": "Wooden Bookshelf Worn",
+    "authors": [
+      "Ulan Cabanilla"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/wooden_bookshelf_worn",
+    "use": ""
+  },
+  "Sofa_01": {
+    "type": "model",
+    "name": "Sofa 01",
+    "authors": [
+      "Kirill Sannikov"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/Sofa_01",
+    "use": ""
+  },
+  "ClassicNightstand_01": {
+    "type": "model",
+    "name": "Classic Nightstand 01",
+    "authors": [
+      "Kirill Sannikov"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/ClassicNightstand_01",
+    "use": ""
+  },
+  "steel_frame_shelves_01": {
+    "type": "model",
+    "name": "Steel Frame Shelves 01",
+    "authors": [
+      "James Ray Cock"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/steel_frame_shelves_01",
+    "use": ""
+  },
+  "worn_metal_rack": {
+    "type": "model",
+    "name": "Worn Metal Rack",
+    "authors": [
+      "Luca B"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/worn_metal_rack",
+    "use": ""
+  },
+  "plastic_monobloc_chair_01": {
+    "type": "model",
+    "name": "Plastic Monobloc Chair 01",
+    "authors": [
+      "Kuutti Siitonen"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/plastic_monobloc_chair_01",
+    "use": ""
+  },
+  "wheelchair_01": {
+    "type": "model",
+    "name": "Wheelchair 01",
+    "authors": [
+      "Garreth Dean"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/wheelchair_01",
+    "use": ""
+  },
+  "metal_stool_01": {
+    "type": "model",
+    "name": "Metal Stool 01",
+    "authors": [
+      "Ulan Cabanilla"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/metal_stool_01",
+    "use": ""
+  },
+  "CashRegister_01": {
+    "type": "model",
+    "name": "Cash Register 01",
+    "authors": [
+      "Joe Seabuhr"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/CashRegister_01",
+    "use": ""
+  },
+  "cardboard_box_01": {
+    "type": "model",
+    "name": "Cardboard Box 01",
+    "authors": [
+      "Rahul Chaudhary"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/cardboard_box_01",
+    "use": ""
+  },
+  "Barrel_01": {
+    "type": "model",
+    "name": "Barrel_01",
+    "authors": [
+      "Jorge Camacho"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/Barrel_01",
+    "use": ""
+  },
+  "metal_trash_can": {
+    "type": "model",
+    "name": "Metal Trash Can",
+    "authors": [
+      "GurJas Studios"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/metal_trash_can",
+    "use": ""
+  },
+  "trashbag": {
+    "type": "model",
+    "name": "Trashbag",
+    "authors": [
+      "Benny Weimer"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/trashbag",
+    "use": ""
+  },
+  "plastic_crate_01": {
+    "type": "model",
+    "name": "Plastic Crate 01",
+    "authors": [
+      "PierreB3D"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/plastic_crate_01",
+    "use": ""
+  },
+  "wooden_crate_01": {
+    "type": "model",
+    "name": "Wooden Crate 01",
+    "authors": [
+      "James Ray Cock"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/wooden_crate_01",
+    "use": ""
+  },
+  "can_rusted": {
+    "type": "model",
+    "name": "Can Rusted",
+    "authors": [
+      "Rahul Chaudhary"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/can_rusted",
+    "use": ""
+  },
+  "old_tyre": {
+    "type": "model",
+    "name": "Old Tyre",
+    "authors": [
+      "MP"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/old_tyre",
+    "use": ""
+  },
+  "vintage_suitcase": {
+    "type": "model",
+    "name": "Vintage Suitcase",
+    "authors": [
+      "Maximilian Schuster"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/vintage_suitcase",
+    "use": ""
+  },
+  "cement_bag": {
+    "type": "model",
+    "name": "Cement Bag",
+    "authors": [
+      "PierreB3D"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/cement_bag",
+    "use": ""
+  },
+  "plastic_bottle_gallon": {
+    "type": "model",
+    "name": "Plastic Bottle Gallon",
+    "authors": [
+      "Rahul Chaudhary"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/plastic_bottle_gallon",
+    "use": ""
+  },
+  "wooden_bucket_01": {
+    "type": "model",
+    "name": "Wooden Bucket 01",
+    "authors": [
+      "James Ray Cock"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/wooden_bucket_01",
+    "use": ""
+  },
+  "Television_01": {
+    "type": "model",
+    "name": "Television 01",
+    "authors": [
+      "Gabriel Radić"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/Television_01",
+    "use": ""
+  },
+  "vintage_radio_transceiver": {
+    "type": "model",
+    "name": "Vintage Radio Transceiver",
+    "authors": [
+      "Mateusz Sadek"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/vintage_radio_transceiver",
+    "use": ""
+  },
+  "book_encyclopedia_set_01": {
+    "type": "model",
+    "name": "Book Encyclopedia Set 01",
+    "authors": [
+      "John Malcolm"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/book_encyclopedia_set_01",
+    "use": ""
+  },
+  "clipboard": {
+    "type": "model",
+    "name": "Clipboard",
+    "authors": [
+      "ProgrammerOnCoffee"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/clipboard",
+    "use": ""
+  },
+  "wooden_ladder": {
+    "type": "model",
+    "name": "Wooden Ladder",
+    "authors": [
+      "Miroslav Turura"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/wooden_ladder",
+    "use": ""
+  },
+  "plastic_broom": {
+    "type": "model",
+    "name": "Plastic Broom",
+    "authors": [
+      "L"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/plastic_broom",
+    "use": ""
+  },
+  "spray_paint_bottles": {
+    "type": "model",
+    "name": "Spray Paint Bottles",
+    "authors": [
+      "James Ray Cock"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/spray_paint_bottles",
+    "use": ""
+  },
+  "street_rat": {
+    "type": "model",
+    "name": "Street Rat",
+    "authors": [
+      "Sean Buckley"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/street_rat",
+    "use": ""
+  },
+  "old_gas_mask": {
+    "type": "model",
+    "name": "Old Gas Mask",
+    "authors": [
+      "Michał Wiśniewski"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/old_gas_mask",
+    "use": ""
+  },
+  "medical_box": {
+    "type": "model",
+    "name": "Medical Box",
+    "authors": [
+      "Ulan Cabanilla"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/medical_box",
+    "use": ""
+  },
+  "wall_clock": {
+    "type": "model",
+    "name": "Wall Clock",
+    "authors": [
+      "PierreB3D"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/wall_clock",
+    "use": ""
+  },
+  "binder_notebook": {
+    "type": "model",
+    "name": "Binder Notebook",
+    "authors": [
+      "DaDrood"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/binder_notebook",
+    "use": ""
+  },
+  "office_notepads": {
+    "type": "model",
+    "name": "Office Notepads",
+    "authors": [
+      "Ulan Cabanilla"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/office_notepads",
+    "use": ""
+  },
+  "vintage_video_camera": {
+    "type": "model",
+    "name": "Vintage Video Camera",
+    "authors": [
+      "James Ray Cock",
+      "Jenelle van Heerden"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/vintage_video_camera",
+    "use": ""
+  },
+  "vintage_flashlight": {
+    "type": "model",
+    "name": "Vintage Flashlight",
+    "authors": [
+      "Omar M. El-Safy"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/vintage_flashlight",
+    "use": ""
+  },
+  "rusted_wheel_rim_01": {
+    "type": "model",
+    "name": "Rusted Wheel Rim 01",
+    "authors": [
+      "John Hutcheson"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/rusted_wheel_rim_01",
+    "use": ""
+  },
+  "street_lamp_01": {
+    "type": "model",
+    "name": "Street Lamp 01",
+    "authors": [
+      "Josh Dean"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/street_lamp_01",
+    "use": ""
+  },
+  "street_lamp_02": {
+    "type": "model",
+    "name": "Street Lamp 02",
+    "authors": [
+      "Josh Dean"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/street_lamp_02",
+    "use": ""
+  },
+  "modular_electricity_poles": {
+    "type": "model",
+    "name": "Modular Electricity Poles",
+    "authors": [
+      "James Ray Cock"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/modular_electricity_poles",
+    "use": ""
+  },
+  "modular_chainlink_fence": {
+    "type": "model",
+    "name": "Modular Chainlink Fence",
+    "authors": [
+      "James Ray Cock",
+      "Amal Kumar"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/modular_chainlink_fence",
+    "use": ""
+  },
+  "modular_electric_cables": {
+    "type": "model",
+    "name": "Modular Electric Cables",
+    "authors": [
+      "Kuutti Siitonen"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/modular_electric_cables",
+    "use": ""
+  },
+  "modular_pipes": {
+    "type": "model",
+    "name": "Modular Pipes",
+    "authors": [
+      "Kuutti Siitonen"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/modular_pipes",
+    "use": ""
+  },
+  "modular_industrial_pipes_01": {
+    "type": "model",
+    "name": "Modular Industrial Pipes 01",
+    "authors": [
+      "Jorge Camacho"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/modular_industrial_pipes_01",
+    "use": ""
+  },
+  "modular_airduct_rectangular_01": {
+    "type": "model",
+    "name": "Modular Airduct Rectangular 01",
+    "authors": [
+      "James Ray Cock"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/modular_airduct_rectangular_01",
+    "use": ""
+  },
+  "hanging_industrial_lamp": {
+    "type": "model",
+    "name": "Hanging Industrial Lamp",
+    "authors": [
+      "Kuutti Siitonen"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/hanging_industrial_lamp",
+    "use": ""
+  },
+  "mounted_fluorescent_lights": {
+    "type": "model",
+    "name": "Mounted Fluorescent Lights",
+    "authors": [
+      "Ulan Cabanilla"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/mounted_fluorescent_lights",
+    "use": ""
+  },
+  "pull_chain_light_socket": {
+    "type": "model",
+    "name": "Pull Chain Light Socket",
+    "authors": [
+      "Josh Dean"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/pull_chain_light_socket",
+    "use": ""
+  },
+  "industrial_wall_sconce": {
+    "type": "model",
+    "name": "Industrial Wall Sconce",
+    "authors": [
+      "Ulan Cabanilla"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/industrial_wall_sconce",
+    "use": ""
+  },
+  "fire_hydrant": {
+    "type": "model",
+    "name": "Fire Hydrant",
+    "authors": [
+      "Gonçalo Felício"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/fire_hydrant",
+    "use": ""
+  },
+  "utility_box_01": {
+    "type": "model",
+    "name": "Utility Box 01",
+    "authors": [
+      "James Ray Cock"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/utility_box_01",
+    "use": ""
+  },
+  "power_box_01": {
+    "type": "model",
+    "name": "Power Box 01",
+    "authors": [
+      "Rico Cilliers",
+      "Yann Kervran"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/power_box_01",
+    "use": ""
+  },
+  "exterior_aircon_unit": {
+    "type": "model",
+    "name": "Exterior Aircon Unit",
+    "authors": [
+      "Monsta3D"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/exterior_aircon_unit",
+    "use": ""
+  },
+  "water_manhole_cover": {
+    "type": "model",
+    "name": "Water Manhole Cover",
+    "authors": [
+      "Raunox"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/water_manhole_cover",
+    "use": ""
+  },
+  "concrete_road_barrier": {
+    "type": "model",
+    "name": "Concrete Road Barrier",
+    "authors": [
+      "Amal Kumar"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/concrete_road_barrier",
+    "use": ""
+  },
+  "fire_alarm": {
+    "type": "model",
+    "name": "Fire Alarm",
+    "authors": [
+      "Slinc"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/fire_alarm",
+    "use": ""
+  },
+  "security_camera_01": {
+    "type": "model",
+    "name": "Security Camera 01",
+    "authors": [
+      "Alexander Otterbeck",
+      "Yann Kervran"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/security_camera_01",
+    "use": ""
+  },
+  "rollershutter_door": {
+    "type": "model",
+    "name": "Rollershutter Door",
+    "authors": [
+      "MP"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/rollershutter_door",
+    "use": ""
+  },
+  "covered_car": {
+    "type": "model",
+    "name": "Covered Car",
+    "authors": [
+      "MP"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/covered_car",
+    "use": ""
+  },
+  "Chandelier_01": {
+    "type": "model",
+    "name": "Chandelier 01",
+    "authors": [
+      "Kirill Sannikov"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/Chandelier_01",
+    "use": ""
+  },
+  "modular_fire_escape": {
+    "type": "model",
+    "name": "Modular Fire Escape",
+    "authors": [
+      "Juniix"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/modular_fire_escape",
+    "use": ""
+  },
+  "tree_small_02": {
+    "type": "model",
+    "name": "Tree Small 02",
+    "authors": [
+      "Rico Cilliers"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/tree_small_02",
+    "use": ""
+  },
+  "pine_tree_01": {
+    "type": "model",
+    "name": "Pine Tree 01",
+    "authors": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/pine_tree_01",
+    "use": ""
+  },
+  "fir_tree_01": {
+    "type": "model",
+    "name": "Fir Tree 01",
+    "authors": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/fir_tree_01",
+    "use": ""
+  },
+  "shrub_01": {
+    "type": "model",
+    "name": "Shrub 01",
+    "authors": [
+      "Rico Cilliers"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/shrub_01",
+    "use": ""
+  },
+  "shrub_02": {
+    "type": "model",
+    "name": "Shrub 02",
+    "authors": [
+      "Rico Cilliers"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/shrub_02",
+    "use": ""
+  },
+  "shrub_03": {
+    "type": "model",
+    "name": "Shrub 03",
+    "authors": [
+      "Rico Cilliers"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/shrub_03",
+    "use": ""
+  },
+  "shrub_04": {
+    "type": "model",
+    "name": "Shrub 04",
+    "authors": [
+      "Rico Cilliers"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/shrub_04",
+    "use": ""
+  },
+  "grass_medium_01": {
+    "type": "model",
+    "name": "Grass Medium 01",
+    "authors": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/grass_medium_01",
+    "use": ""
+  },
+  "grass_medium_02": {
+    "type": "model",
+    "name": "Grass Medium 02",
+    "authors": [
+      "Rico Cilliers"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/grass_medium_02",
+    "use": ""
+  },
+  "weed_plant_02": {
+    "type": "model",
+    "name": "Weed Plant 02",
+    "authors": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/weed_plant_02",
+    "use": ""
+  },
+  "nettle_plant": {
+    "type": "model",
+    "name": "Nettle Plant",
+    "authors": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/nettle_plant",
+    "use": ""
+  },
+  "dead_tree_trunk": {
+    "type": "model",
+    "name": "Dead Tree Trunk",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/dead_tree_trunk",
+    "use": ""
+  },
+  "tree_stump_01": {
+    "type": "model",
+    "name": "Tree Stump 01",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/tree_stump_01",
+    "use": ""
+  },
+  "moss_01": {
+    "type": "model",
+    "name": "Moss 01",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/moss_01",
+    "use": ""
+  },
+  "fern_02": {
+    "type": "model",
+    "name": "Fern 02",
+    "authors": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/fern_02",
+    "use": ""
+  },
+  "rock_moss_set_01": {
+    "type": "model",
+    "name": "Rock Moss Set 01",
+    "authors": [
+      "Kless Gyzen"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/rock_moss_set_01",
+    "use": ""
+  },
+  "root_cluster_01": {
+    "type": "model",
+    "name": "Root Cluster 01",
+    "authors": [
+      "Jenelle van Heerden",
+      "Rico Cilliers"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/root_cluster_01",
+    "use": ""
+  },
+  "dandelion_01": {
+    "type": "model",
+    "name": "Dandelion 01",
+    "authors": [
+      "Rob Tuytel",
+      "Rico Cilliers"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://polyhaven.com/a/dandelion_01",
+    "use": ""
+  }
+}

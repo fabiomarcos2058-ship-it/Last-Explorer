@@ -1,0 +1,26 @@
+# Cache e arquivos locais do Godot
+game/.godot/
+game/override.cfg
+*.tmp
+
+# Saídas de build, instaladores e backups (o instalador vai como "release", não no código)
+build/
+dist/
+backups/
+screenshots/
+
+# Material de referência de terceiros e downloads brutos: nunca publicar
+references/
+downloads/
+docs/REFERENCE_ANALYSIS.md
+
+# Ferramentas pesadas baixadas (Godot, Blender, ffmpeg, Inno Setup)
+tools/godot/
+tools/blender-*/
+tools/ffmpeg/
+tools/innosetup/
+tools/rcedit-x64.exe
+
+# Python
+__pycache__/
+*.pyc

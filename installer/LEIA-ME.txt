@@ -1,0 +1,62 @@
+LAST EXPLORER  -  versão 0.2.1
+Exploração urbana em primeira pessoa com terror psicológico discreto.
+
+COMO JOGAR
+  Abra "Last Explorer" pelo Menu Iniciar ou pela Área de Trabalho.
+  Em "Nova exploração", escolha o horário (Manhã, Meio-dia, Tarde, Entardecer,
+  Noite ou Madrugada) e o ponto de partida. Explore livremente.
+
+PRÓLOGO EM CASA
+  Você é um streamer de exploração urbana e começa no seu apartamento.
+  No PC: inicie a live, leia o chat, escolha o destino e veja a pauta.
+  Coma alguma coisa (quem sai com fome cansa mais rápido) e pegue a
+  lanterna, a câmera e as pilhas. Depois, saia pela porta.
+  Para pular o prólogo, desmarque "Começar em casa" em Nova exploração.
+
+PILHAS DA LANTERNA
+  A carga dura cerca de 10 minutos de lanterna acesa. Com pouca carga a
+  luz amarela e começa a piscar. R troca pelas pilhas de reserva.
+  Procure pilhas pelos lugares que explorar.
+
+PAUTA DE FOTOS
+  Cada exploração sorteia uma pauta: 6 fotos que o editor do blog quer
+  (banco, Arcade, rua, bosque e uma anomalia). Veja a lista e as dicas no
+  diário (J); ela também aparece no canto da tela com a câmera erguida.
+  Enquadre o assunto perto do centro do visor e fotografe. Completar tudo
+  libera uma última foto. Confira cada foto: a câmera às vezes vê o que
+  você não vê.
+
+CONTROLES
+  W A S D / setas ........ andar
+  Shift .................. correr (abaixa a câmera, se estiver erguida)
+  Ctrl ou C .............. agachar
+  Espaço ................. pular
+  E / botão esquerdo ..... interagir (portas, gavetas, armários, objetos)
+  F ...................... lanterna
+  R ...................... trocar as pilhas da lanterna
+  Roda do mouse .......... foco do feixe da lanterna
+  Q / botão direito ...... erguer/abaixar a câmera fotográfica
+  E / botão esquerdo ..... fotografar (com a câmera erguida)
+  Tab ou I ............... inventário
+  J ...................... diário de descobertas e pauta de fotos
+  F5 / F9 ................ salvar / carregar rápido
+  Esc .................... pausa (salvar, carregar, configurações)
+
+GRÁFICOS
+  Na primeira execução o jogo detecta o hardware e escolhe um preset
+  (Muito baixo, Baixo, Médio, Alto, Ultra, Cinematográfico). Ajuste em
+  Configurações, inclusive item por item.
+
+ATUALIZAÇÕES
+  Quando houver versão nova publicada, o menu mostra "JOGO DESATUALIZADO"
+  com o botão "Atualizar agora".
+
+ARQUIVOS DO JOGADOR
+  Saves e configurações: %APPDATA%\Godot\app_userdata\Last Explorer
+  A desinstalação não apaga esses arquivos.
+
+REQUISITOS
+  Windows 10/11 64 bits, placa de vídeo com Vulkan (testado em Intel HD 530).
+
+Créditos e licenças dos assets: CREDITOS.md (pasta de instalação).
+Feito com Godot Engine (licença MIT).
