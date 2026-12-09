@@ -155,7 +155,7 @@ Todos os comandos abaixo são executados na raiz do projeto.
 1. Suba a versão em `game/project.godot` (`config/version`) e em `installer/LastExplorer.iss` (`AppVersion`).
 2. Exporte (`tools/exportar.bat`) e gere o instalador (`installer/gerar_instalador.bat`).
 3. Hospede o instalador num endereço **https** público (por exemplo, um *release* do GitHub).
-4. Hospede também um `versao.json` no formato de `installer/versao.json`, apontando para o instalador.
+4. Atualize `installer/versao.json`: versão, endereço do instalador no release e `sha256` do instalador (`Get-FileHash dist\LastExplorer_Setup_X.exe`). Sem o hash o jogo não oferece a atualização, e se o arquivo baixado não conferir ele não é executado. O jogo lê esse arquivo direto do ramo `main` no GitHub, então suba o release **antes** de enviar o `versao.json` novo.
 5. Coloque o endereço do `versao.json` em `game/project.godot`, `[last_explorer] update/manifest_url`, e gere a build. Também dá para usar um `update.cfg` ao lado do `LastExplorer.exe`: `[update]` + `manifest_url="https://..."`.
 
 As cópias já instaladas, ao abrir o menu, comparam a própria versão com a do manifesto.

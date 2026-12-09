@@ -50,4 +50,4 @@ global_illumination/sdfgi/frames_to_converge=2
 
 [last_explorer]
 
-update/manifest_url=""
+update/manifest_url="https://raw.githubusercontent.com/fabiomarcos2058-ship-it/Last-Explorer/main/installer/versao.json"

@@ -8,7 +8,8 @@ extends Node
 ## Sem endereço configurado o atualizador não faz nada (nenhum acesso à rede).
 ##
 ## Formato do manifesto (ver installer/versao.json):
-##   {"version": "0.2.0", "installer_url": "https://.../LastExplorer_Setup_0.2.0.exe", "notes": "..."}
+##   {"version": "0.2.1", "installer_url": "https://.../LastExplorer_Setup_0.2.1.exe", "sha256": "<64 hex>", "notes": "..."}
+## A atualização só é oferecida com "sha256"; o instalador baixado só roda se o hash conferir.
 
 signal update_available(version: String, notes: String)
 signal up_to_date
@@ -19,6 +20,7 @@ signal download_failed(reason: String)
 var current_version: String = str(ProjectSettings.get_setting("application/config/version", "0.0.0"))
 var latest_version := ""
 var installer_url := ""
+var installer_sha256 := ""
 var _http: HTTPRequest
 var _dl: HTTPRequest
 var _dl_path := ""
@@ -72,7 +74,9 @@ func _on_manifest(result: int, code: int, _headers: PackedStringArray, body: Pac
 		return
 	latest_version = str(data.version)
 	installer_url = str(data.get("installer_url", ""))
-	if is_newer(latest_version, current_version) and installer_url.begins_with("https://"):
+	installer_sha256 = str(data.get("sha256", "")).strip_edges().to_lower()
+	# sem hash não oferece a atualização: o instalador baixado é executado, então precisa ser conferido
+	if is_newer(latest_version, current_version) and installer_url.begins_with("https://") and installer_sha256.length() == 64:
 		update_available.emit(latest_version, str(data.get("notes", "")))
 	else:
 		up_to_date.emit()
@@ -110,6 +114,10 @@ func _on_downloaded(result: int, code: int, _h: PackedStringArray, _b: PackedByt
 	_dl.queue_free()
 	if result != HTTPRequest.RESULT_SUCCESS or code != 200 or not FileAccess.file_exists(_dl_path):
 		download_failed.emit("download falhou (%d / %d)" % [result, code])
+		return
+	if FileAccess.get_sha256(_dl_path).to_lower() != installer_sha256:
+		DirAccess.remove_absolute(_dl_path)
+		download_failed.emit("o arquivo baixado não confere (SHA-256 diferente); não foi executado")
 		return
 	download_progress.emit(1.0)
 	# o instalador (Inno Setup) fecha o jogo aberto, atualiza os arquivos e reabre o jogo no final

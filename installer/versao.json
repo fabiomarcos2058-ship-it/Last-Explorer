@@ -1,5 +1,6 @@
 {
-  "version": "0.2.0",
-  "installer_url": "https://SEU-ENDERECO/LastExplorer_Setup_0.2.0.exe",
-  "notes": "Prólogo em casa, pilhas da lanterna, assombrações que pioram com o tempo, noite mais escura."
+  "version": "0.2.1",
+  "installer_url": "https://github.com/fabiomarcos2058-ship-it/Last-Explorer/releases/download/v0.2.1/LastExplorer_Setup_0.2.1.exe",
+  "sha256": "c57c6ba8e7c06235a2cddb25a7f819232ab0cd4bd4dfdd55c0ed743e4435cbc4",
+  "notes": "Visual mais polido: paredes sem repetição, escadas sólidas, luminárias penduradas, cozinha detalhada, menu e bilhetes novos."
 }
